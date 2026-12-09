@@ -1,3 +1,16 @@
+# English Notes
+
+This repository contains the LaTeX source code and the final compiled document (PDF) of my English notes.
+
+## ⚠️ Disclaimer & Terms of Use
+This documentation is written solely for educational and informational purposes. It is not an accredited publication and is in no way intended to replace peer-reviewed academic literature or official reference textbooks.
+
+All material is provided free of charge. **Any use, reproduction, or distribution of this document for commercial or profit-making purposes is strictly prohibited.**
+
+## How to Read the Notes
+No knowledge of LaTeX markup or local compiler setup is required to read these notes.
+The precompiled build is immediately available: simply select the *main.pdf* file in the repository's root directory and download it using the native download button (*Download raw file* icon).
+
 # Appunti di Inglese
 
 Questo repository contiene il codice sorgente in LaTeX e il documento finale (PDF) dei miei appunti di Inglese.
